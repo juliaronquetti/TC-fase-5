@@ -1,0 +1,4 @@
+﻿ano,registros,alunos_unicos,duplicatas_ra_ano,idade_ausente_pct,inde_ausente_pct,ipp_ausente_pct,valores_indicadores_fora_0_10,defasagem_inconsistente,ian_inconsistente
+2022,860,860,0,0.0,0.0,100.0,0,0,0
+2023,1014,1014,0,0.0,8.185404339250493,7.495069033530571,26,0,0
+2024,1156,1156,0,0.0,8.823529411764707,8.823529411764707,122,2,0
