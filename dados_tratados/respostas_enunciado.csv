@@ -1,0 +1,12 @@
+﻿pergunta,tema,resposta,cuidado
+1,IAN e defasagem,A parcela com defasagem caiu de 69.9% em 2022 para 46.2% em 2024; a queda é principalmente da defasagem moderada e severa.,A base é anual e muda de composição.
+2,IDA,"O IDA mediano foi 6.30, 6.80 e 6.75. Há melhora em 2023 e leve recuo em 2024, portanto não é uma alta monotônica.",O comportamento varia entre fases.
+3,"IEG, IDA e IPV","IEG apresenta associação positiva com IDA e IPV, mas a intensidade varia entre os anos.",Correlação não demonstra causalidade.
+4,IAA,"Em 2024, 23.4% ficaram dentro da faixa exploratória de coerência de ±1 ponto entre IAA e IDA.",A faixa de ±1 ponto é uma convenção analítica.
+5,IPS antecedente,"A frequência de queda futura de IDA/IEG muda entre grupos de IPS, mas o padrão deve ser interpretado separadamente por transição.",Análise exploratória; outros fatores podem explicar a queda.
+6,IPP e IAN,"Em 2024, a correlação IPP × IAN foi 0.16. Os indicadores parecem captar dimensões complementares, não equivalentes.",IPP não existe em 2022.
+7,IPV,"Os indicadores mais associados ao IPV foram 2022: IDA, 2023: IDA, 2024: IPP.",Associação não significa influência causal.
+8,INDE,A combinação 'IDA + IEG + IPS + IPP' apresentou INDE mediano de 8.32 entre os grupos com pelo menos 20 registros.,O INDE é calculado a partir dos próprios componentes.
+9,Machine Learning,"O Gradient boosting alcançou ROC-AUC de 0.896, recall de 82.8% e precisão de 73.9% no teste temporal. Entre alunos sem risco atual, o top 20% capturou 56.0% dos novos riscos.","Usar como apoio à priorização, com monitoramento de calibração e desempenho por grupo."
+10,Efetividade,"Entre os alunos pareados, 30.8% melhoraram a defasagem em 2022→2023 e 40.9% em 2023→2024. Os demais indicadores apresentam trajetórias menos uniformes.","Sem grupo de controle, falamos em evidência consistente, não causalidade."
+11,Insights e ação,"Priorizar alertas por trajetória individual, combinar dimensões acadêmicas e psicossociais e diferenciar ingressantes de veteranos.",Revisar ausências e mudanças de instrumento entre anos.

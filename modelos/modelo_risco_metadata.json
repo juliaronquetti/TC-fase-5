@@ -1,0 +1,41 @@
+{
+  "modelo": "Gradient boosting",
+  "alvo": "defasagem_futuro < 0",
+  "features": [
+    "fase_num",
+    "idade",
+    "tempo_programa",
+    "defasagem_atual",
+    "iaa",
+    "ieg",
+    "ips",
+    "ida",
+    "ipv",
+    "matematica",
+    "portugues",
+    "numero_avaliacoes"
+  ],
+  "limiar_operacional": 0.38999999999999996,
+  "periodos_treino_deploy": [
+    "2022→2023",
+    "2023→2024"
+  ],
+  "periodo_teste_reportado": "2023→2024",
+  "metricas_teste": {
+    "roc_auc": 0.8960825826252522,
+    "average_precision": 0.8483966092823685,
+    "brier": 0.1317426655085375,
+    "acuracia": 0.8130718954248366,
+    "acuracia_balanceada": 0.8154927676262469,
+    "precisao": 0.7391304347826086,
+    "recall": 0.827922077922078,
+    "f1": 0.781010719754977,
+    "especificidade": 0.8030634573304157,
+    "tn": 367,
+    "fp": 90,
+    "fn": 53,
+    "tp": 255
+  },
+  "sklearn_version": "1.9.0",
+  "random_state": 42
+}
