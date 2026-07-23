@@ -8,7 +8,6 @@ O trabalho combina análise exploratória, storytelling, acompanhamento longitud
 
 - **Streamlit:** https://juliaronquetti-tc-fase-5-app-o20feh.streamlit.app/
 - **Repositório:** [github.com/juliaronquetti/TC-fase-5](https://github.com/juliaronquetti/TC-fase-5)
-- **Relatório completo:** [Relatório com perguntas, respostas e evidências](entregaveis/Relatorio_Editavel_Datathon_Perguntas_Respostas_Evidencias.docx)
 
 ## Contexto
 
